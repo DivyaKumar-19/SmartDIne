@@ -1,0 +1,43 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.8rem;
+}
+
+input#query {
+    border-radius: 0.5rem 0 0 0.5rem;
+}
+
+button.btn {
+    border-radius: 0 0.5rem 0.5rem 0;
+}
+
+#result .card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+#result .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    color: #0d6efd;
+    font-weight: 700;
+}
+
+.card p {
+    font-size: 1rem;
+}
+
+footer {
+    position: relative;
+    
+    width: 100%;
+}
